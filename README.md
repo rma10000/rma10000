@@ -4,7 +4,7 @@
 * Local UK payment compliance console that screens sanctions, enforces £10k regulatory limits, and drafts National Crime Agency (NCA) reports with full audit trails
 
 
-## [kyb-merchant-onboarding-orchestrator](https://github.com/rma10000/kyb-merchant-onboarding-orchestrator) (Python, MCP, LangGraph, SQLlite)
+## [kyb-merchant-onboarding-orchestrator](https://github.com/rma10000/kyb-merchant-onboarding-orchestrator) (Python, MCP, LangGraph, SQLite)
 * Local MCP merchant onboarding tool that checks UK Companies House records, screens directors and >25% owners against UK OFSI sanctions, and pauses risky cases with a SHA-256 audit log
 
 
