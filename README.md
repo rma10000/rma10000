@@ -5,7 +5,7 @@
 
 
 ## [kyb-merchant-onboarding-orchestrator](https://github.com/rma10000/kyb-merchant-onboarding-orchestrator) (Python, MCP, LangGraph, SQLlite)
-*Local MCP merchant onboarding tool that checks UK Companies House records, screens directors and >25% owners against UK OFSI sanctions, and pauses risky cases with a SHA-256 audit log
+* Local MCP merchant onboarding tool that checks UK Companies House records, screens directors and >25% owners against UK OFSI sanctions, and pauses risky cases with a SHA-256 audit log
 
 
 ## [ops-approval-orchestrator](https://github.com/rma10000/ops-approval-orchestrator) (Python, LangGraph, Groq, SQLite)
