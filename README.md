@@ -1,7 +1,7 @@
 # Project Overview
 
 ## [universal-sql-analyst-agent](https://github.com/rma10000/universal-sql-analyst-agent) (Python, LLM, RAG, Fine-tuning, MySQL)
-A local SQL data agent that reads messy CSV, Excel, XML, PPTX, and SQL files, cleans mixed currencies and dates, blocks unsafe queries before they run, and fixes failed SQL automatically
+* SQL data agent that reads messy CSV, Excel, XML, PPTX, and SQL files, cleans mixed currencies and dates, blocks unsafe queries before they run, and fixes failed SQL automatically
 
 
 ## [payment-compliance-orchestrator](https://github.com/rma10000/payment-compliance-orchestrator) (C#, .NET 10, Semantic Kernel, React)
