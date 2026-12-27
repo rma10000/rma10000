@@ -22,4 +22,4 @@
 * Local payment webhook simulator and SQL audit tool that tests event_id idempotency keys, exponential backoff retries under simulated HTTP 500 load, and LEFT JOIN ledger checks
 
 ## [ai-incident-triage-mcp](https://github.com/rma10000/ai-incident-triage-mcp) (Python, MCP, SQLite, pytest)
-* Local Model Context Protocol (MCP) triage service that ingests P1 payment alerts, correlates SQLite error logs with markdown runbooks, and writes instant incident summaries at £0 runtime cost
+* Local Model Context Protocol (MCP) triage service that ingests P1 payment alerts, correlates SQLite error logs with markdown runbooks, and writes instant incident summaries
