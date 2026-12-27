@@ -1,6 +1,6 @@
 # Project Overview
 
-## [vendor-invoice-broswer-agent](https://github.com/rma10000/vendor-invoice-browser-agent) (Python, Multi-Agent, Playwright, Invoice-Processing)
+## [vendor-invoice-broswer-agent](https://github.com/rma10000/vendor-invoice-browser-agent) (Python, Multi-Agent, Playwright, Ollama)
 * Local AI invoice agent built with Playwright, FastAPI, and Ollama to collect supplier bills, mask UK GDPR bank data, check GB VAT rules in SQLite, and log audit hashes
 
 ## [universal-sql-analyst-agent](https://github.com/rma10000/universal-sql-analyst-agent) (Python, LLM, RAG, Fine-tuning, MySQL)
