@@ -1,12 +1,13 @@
 # Project Overview
 
+## [vendor_invoice_broswer_agent](https://github.com/rma10000/vendor-invoice-browser-agent) (Python, Multi-Agent, Vision AI, Invoice-Processing)
+* Local AI invoice agent built with Playwright, FastAPI, and Ollama to collect supplier bills, mask UK GDPR bank data, check GB VAT rules in SQLite, and log audit hashes
+
 ## [universal-sql-analyst-agent](https://github.com/rma10000/universal-sql-analyst-agent) (Python, LLM, RAG, Fine-tuning, MySQL)
 * SQL data agent that reads messy CSV, Excel, XML, PPTX, and SQL files, cleans mixed currencies and dates, blocks unsafe queries before they run, and fixes failed SQL automatically
 
-
 ## [payment-compliance-orchestrator](https://github.com/rma10000/payment-compliance-orchestrator) (C#, .NET 10, Semantic Kernel, React)
 * Local UK payment compliance console that screens sanctions, enforces £10k regulatory limits, and drafts National Crime Agency (NCA) reports with full audit trails
-
 
 ## [kyb-merchant-onboarding-orchestrator](https://github.com/rma10000/kyb-merchant-onboarding-orchestrator) (Python, MCP, LangGraph, SQLite)
 * Local MCP merchant onboarding tool that checks UK Companies House records, screens directors and >25% owners against UK OFSI sanctions, and pauses risky cases with a SHA-256 audit log
