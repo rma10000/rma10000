@@ -1,7 +1,7 @@
 # Project Overview
 
 
-## [merchant-settlement-ledger](https://github.com/rma10000/merchant-settlement-ledger) (Python, Alembic, Playwright, PostGreSQL)
+## [merchant-settlement-ledger](https://github.com/rma10000/merchant-settlement-ledger) (Python, Alembic, Playwright, PostgreSQL)
 * UK merchant payout and GBP ledger built with Python, FastAPI, PostgreSQL/SQLite, and Alembic. Includes Authentication JWT login, IP rate limits, backups, security testing and mobile tests
 
 ## [vendor-invoice-browser-agent](https://github.com/rma10000/vendor-invoice-browser-agent) (Python, Multi-Agent, Playwright, Ollama)
