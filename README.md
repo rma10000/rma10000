@@ -1,5 +1,7 @@
 # Project Overview
 
+## [voice-ftr-support-agent](https://github.com/rma10000/voice-ftr-support-agent) (Python, Whisper, Gradio, SQLite)
+* UK customer support desk and fraud access agent built with Python, Whisper, SQLite, and Gradio with file safety checks, 3-attempt blocks, helpdesk plugins, and human-approved error logs
 
 ## [merchant-settlement-ledger](https://github.com/rma10000/merchant-settlement-ledger) (Python, Alembic, Playwright, PostgreSQL)
 * UK merchant payout and GBP ledger built with Python, FastAPI, PostgreSQL/SQLite, and Alembic. Includes Authentication JWT login, IP rate limits, backups, security testing and mobile tests
